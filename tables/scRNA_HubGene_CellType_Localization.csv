@@ -1,0 +1,5 @@
+"bulk_hub_gene","scRNA_gene","top_localized_cell_type","detection_fraction","average_expression"
+"CDH3","CDH3","Epithelial cells",0.219537191865796,0.132713854408988
+"ETV4","ETV4","Epithelial cells",0.415664275311505,0.392282103285717
+"FOXQ1","FOXQ1","Epithelial cells",0.0188251793516371,0.0165198049551366
+"KRT80","KRT80","Epithelial cells",0.248880737903878,0.215776462126101
